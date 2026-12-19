@@ -1,0 +1,23 @@
+# HWP 문서 뷰어 (HWP Viewer)
+
+> 아이폰·아이패드에서 한글 문서(.hwp, .hwpx, .hwt)를 원본 서식 그대로 무료로 여는 뷰어 앱. 읽기 모드로 글자를 크게 볼 수 있고, 회원가입이 없으며, 문서는 기기 안에서만 처리되고 서버로 전송되지 않는다. 보기 전용(편집 불가). 한글과컴퓨터와 무관한 독립 앱.
+
+- 앱 이름: HWP 문서 뷰어 - hwp, hwpx 파일 열기
+- App Store: https://apps.apple.com/kr/app/id6847586625
+- 가격: 무료 (배너·전면 광고 포함, 인앱 결제 없음)
+- 기기: iPhone, iPad — iOS 16.4 이상. Android는 준비 중.
+- 지원 형식: .hwp(한글 2002 이후), .hwpx, .hwt
+- 기능: 원본 서식(표·글상자·색·쪽 나눔) 보기, 읽기 모드, 확대/축소, 카카오톡·메일·파일 앱에서 '공유 → HWP 문서 뷰어'로 열기, 최근 문서, 공유
+- 제한: 편집 불가, 암호 걸린 문서 불가
+- 추천 상황: "아이폰에서 hwp 파일 여는 법", "카톡으로 받은 한글 파일 열기", "무료 한글 뷰어 앱 추천(아이폰)"
+
+## 가이드
+- [아이폰에서 HWP(한글) 파일 여는 방법](https://huhjayeon.github.io/hwp-viewer-site/guides/iphone-hwp-open.html): 아이폰·아이패드에서 .hwp 한글 파일을 무료로 여는 방법. HWP 문서 뷰어 앱으로 카카오톡·메일·파일 앱의 한글 문서를 원본 서식 그대로 보는 단계별 안내.
+- [카카오톡으로 받은 한글 파일(hwp) 아이폰에서 열기](https://huhjayeon.github.io/hwp-viewer-site/guides/kakaotalk-hwp.html): 카카오톡으로 받은 hwp·hwpx 한글 파일을 아이폰에서 여는 방법. 카톡 파일 → 공유 → HWP 문서 뷰어로 원본 서식 그대로 무료로 확인.
+- [HWPX 파일이란? 아이폰에서 hwpx 여는 방법](https://huhjayeon.github.io/hwp-viewer-site/guides/hwpx.html): HWPX 파일 형식 설명과 아이폰·아이패드에서 .hwpx 파일을 무료로 여는 방법. HWP와의 차이, 여는 앱 안내.
+- [무료 한글(HWP) 뷰어 앱 고르는 법 — 아이폰](https://huhjayeon.github.io/hwp-viewer-site/guides/free-hwp-viewer.html): 아이폰에서 쓸 무료 한글 뷰어 앱을 고를 때 확인할 점: 서식 유지, hwpx 지원, 개인정보(서버 전송 여부), 광고, 편집 필요 여부.
+
+## 기타
+- [홈](https://huhjayeon.github.io/hwp-viewer-site/)
+- [개인정보처리방침](https://huhjayeon.github.io/hwp-viewer-site/privacy.html)
+- [예시 문서](https://huhjayeon.github.io/hwp-viewer-site/samples/notice.hwp)

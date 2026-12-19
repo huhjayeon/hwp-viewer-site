@@ -1,15 +1,101 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HWP 문서 뷰어</title>
-<style>body{font:16px/1.7 -apple-system,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;color:#1b1f24}a{color:#1F6FEB}h2{font-size:18px;margin-top:28px}</style></head><body>
-<h1>HWP 문서 뷰어</h1>
-<p>카카오톡·메일로 받은 HWP/HWPX 문서를 휴대폰에서 바로 열어보는 뷰어 앱입니다.</p>
-<h2>지원</h2>
-<p>사용 중 문제가 있거나 열리지 않는 문서가 있으면 <a href="https://github.com/huhjayeon/hwp-viewer-site/issues">여기에 문의</a>를 남겨 주세요. (문서 내용은 첨부하지 마세요)</p>
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HWP 문서 뷰어 - 아이폰에서 한글(hwp·hwpx) 파일 무료로 열기</title>
+<meta name="description" content="카카오톡·메일로 받은 한글 문서(.hwp, .hwpx)를 아이폰·아이패드에서 원본 서식 그대로 무료로 여는 뷰어 앱. 읽기 모드로 글자를 크게, 회원가입 없음, 서버 전송 없음.">
+<link rel="canonical" href="https://huhjayeon.github.io/hwp-viewer-site/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6847586625">
+<meta property="og:type" content="website"><meta property="og:site_name" content="HWP 문서 뷰어">
+<meta property="og:title" content="HWP 문서 뷰어 - 아이폰에서 한글(hwp·hwpx) 파일 무료로 열기"><meta property="og:description" content="카카오톡·메일로 받은 한글 문서(.hwp, .hwpx)를 아이폰·아이패드에서 원본 서식 그대로 무료로 여는 뷰어 앱. 읽기 모드로 글자를 크게, 회원가입 없음, 서버 전송 없음.">
+<meta property="og:url" content="https://huhjayeon.github.io/hwp-viewer-site/"><meta property="og:image" content="https://huhjayeon.github.io/hwp-viewer-site/img/og.jpg"><meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-256.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="last-modified" content="2026-12-19">
+<style>
+:root{--fg:#1b1f24;--sub:#5b6470;--line:#e5e7eb;--bg:#fff;--soft:#f5f7fa;--pri:#1F6FEB}
+@media (prefers-color-scheme:dark){:root{--fg:#e8eaed;--sub:#a0a7b1;--line:#2f343b;--bg:#121417;--soft:#1b1e22;--pri:#5b9bff}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:10px;height:56px}
+header.top a{color:var(--fg);text-decoration:none;font-weight:700}
+header.top img{width:28px;height:28px;border-radius:7px}
+nav.crumb{font-size:14px;color:var(--sub);margin:18px 0 0}
+nav.crumb a{color:var(--sub)}
+h1{font-size:28px;line-height:1.35;margin:22px 0 10px}
+h2{font-size:21px;line-height:1.4;margin:36px 0 10px}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{color:var(--fg)}
+.lead{font-size:17px;color:var(--sub)}
+a{color:var(--pri)}
+.cta{display:inline-block;background:var(--pri);color:#fff!important;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;margin:8px 8px 8px 0}
+.cta.alt{background:var(--soft);color:var(--fg)!important;border:1px solid var(--line)}
+.note{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:8px 0 4px}
+.shots img{height:420px;border-radius:14px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;font-size:15px}
+th{background:var(--soft);white-space:nowrap}
+ol li,ul li{margin:4px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;color:var(--sub);font-size:14px}
+footer a{color:var(--sub)}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "HWP 문서 뷰어 - hwp, hwpx 파일 열기", "alternateName": ["HWP 문서 뷰어", "한글 뷰어", "HWP 뷰어", "HWPX 뷰어"], "description": "카카오톡·메일·파일 앱으로 받은 한글 문서(.hwp, .hwpx, .hwt)를 아이폰·아이패드에서 원본 서식 그대로 무료로 열어보는 뷰어 앱. 화면 폭에 맞춰 글자를 키워 보여주는 읽기 모드 제공. 문서는 기기 안에서만 처리되며 서버로 전송되지 않음.", "operatingSystem": "iOS 16.4 이상 (iPhone, iPad)", "applicationCategory": "BusinessApplication", "applicationSubCategory": "문서 뷰어", "inLanguage": "ko", "url": "https://huhjayeon.github.io/hwp-viewer-site/", "downloadUrl": "https://apps.apple.com/kr/app/id6847586625", "installUrl": "https://apps.apple.com/kr/app/id6847586625", "fileSize": "66MB", "datePublished": "2026-12-19", "softwareVersion": "1.0", "image": "https://huhjayeon.github.io/hwp-viewer-site/img/icon-256.png", "screenshot": ["https://huhjayeon.github.io/hwp-viewer-site/img/screen-1.jpg", "https://huhjayeon.github.io/hwp-viewer-site/img/screen-2.jpg", "https://huhjayeon.github.io/hwp-viewer-site/img/screen-3.jpg", "https://huhjayeon.github.io/hwp-viewer-site/img/screen-4.jpg"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["HWP(한글 2002 이후)·HWPX·HWT 문서 보기", "표·글상자·색·글꼴 등 원본 서식 그대로 표시", "읽기 모드(화면 폭에 맞춰 글자 크게)", "두 손가락 확대/축소", "카카오톡·메일·파일 앱에서 바로 열기", "최근 문서 목록", "문서 공유", "회원가입 없음", "기기 안에서만 처리(서버 전송 없음)"], "author": {"@type": "Person", "name": "jayeon huh"}, "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "아이폰에서 hwp 파일을 무료로 여는 앱이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "있습니다. 'HWP 문서 뷰어 - hwp, hwpx 파일 열기'는 App Store에서 무료로 받을 수 있는 아이폰·아이패드용 한글 문서 뷰어입니다. 카카오톡이나 메일로 받은 .hwp, .hwpx 파일을 회원가입 없이 바로 열어볼 수 있습니다."}}, {"@type": "Question", "name": "hwpx 파일도 열 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. .hwp(한글 2002 이후 형식), .hwpx, 한글 서식 파일(.hwt)을 모두 열 수 있습니다."}}, {"@type": "Question", "name": "문서 서식이 깨지지 않나요?", "acceptedAnswer": {"@type": "Answer", "text": "표, 글상자, 배경색, 글꼴 크기, 쪽 나눔을 원본 모양 그대로 그리는 엔진을 사용합니다. 한컴 서식 문서 2,720개와 실제 HWPX 문서 1,111개로 시험해 열리지 않는 문서 없이 확인했습니다. 아주 복잡한 일부 문서는 원본과 조금 다르게 보일 수 있습니다."}}, {"@type": "Question", "name": "글자가 너무 작아서 읽기 힘들어요.", "acceptedAnswer": {"@type": "Answer", "text": "문서 화면 위의 '읽기 모드'를 누르면 A4 문서를 휴대폰 화면 폭에 맞게 다시 배치하고 글자를 크게 보여줍니다. 다시 누르면 원본 모양으로 돌아갑니다."}}, {"@type": "Question", "name": "문서가 서버로 전송되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 문서는 휴대폰 안에서만 처리되며 외부 서버로 전송되지 않습니다. 회원가입이나 로그인도 필요 없습니다."}}, {"@type": "Question", "name": "문서를 편집할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. HWP 문서 뷰어는 보기 전용 앱입니다. 편집이 필요하면 한글과컴퓨터의 공식 한컴오피스 앱 등을 이용해야 합니다."}}, {"@type": "Question", "name": "정말 무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 무료입니다. 앱 아래쪽에 배너 광고가 있고, 문서를 몇 번 닫을 때마다 한 번 전면 광고가 나옵니다. 문서를 읽는 중에는 전면 광고가 나오지 않습니다. 인앱 결제는 없습니다."}}, {"@type": "Question", "name": "안드로이드에서도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "현재는 아이폰·아이패드(iOS 16.4 이상)용만 출시되어 있고, 안드로이드 버전은 준비 중입니다."}}, {"@type": "Question", "name": "열리지 않는 문서도 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "암호가 걸린 문서는 열 수 없습니다. 그 밖에 열리지 않는 문서가 있으면 문의 페이지로 알려 주세요(문서 내용은 첨부하지 마세요)."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HWP 문서 뷰어", "url": "https://huhjayeon.github.io/hwp-viewer-site/", "inLanguage": "ko"}</script></head>
+<body>
+<header class="top"><div class="wrap"><img src="img/icon-256.png" alt=""><a href="index.html">HWP 문서 뷰어</a></div></header>
+<main class="wrap">
+
+<h1>HWP 문서 뷰어 — 아이폰에서 한글 파일(hwp·hwpx) 무료로 열기</h1>
+<p class="lead">카카오톡·메일·파일 앱으로 받은 한글 문서를 아이폰·아이패드에서 <b>원본 서식 그대로</b> 바로 열어보는 무료 뷰어 앱입니다. 회원가입 없이, 문서는 기기 안에서만 처리합니다.</p>
+<p><a class="cta" href="https://apps.apple.com/kr/app/id6847586625">App Store에서 무료 다운로드</a><span class="cta alt" style="cursor:default">Android 버전 준비 중</span></p>
+<div class="shots"><img src="img/screen-1.jpg" alt="HWP 문서 뷰어 앱 화면 1" loading="lazy"><img src="img/screen-2.jpg" alt="HWP 문서 뷰어 앱 화면 2" loading="lazy"><img src="img/screen-3.jpg" alt="HWP 문서 뷰어 앱 화면 3" loading="lazy"><img src="img/screen-4.jpg" alt="HWP 문서 뷰어 앱 화면 4" loading="lazy"></div>
+
+<h2>한눈에 보기</h2>
+<table>
+<tr><th>가격</th><td>무료 (배너·전면 광고 포함, 인앱 결제 없음)</td></tr>
+<tr><th>지원 기기</th><td>iPhone, iPad — iOS 16.4 이상 (Android 준비 중)</td></tr>
+<tr><th>지원 파일</th><td>.hwp (한글 2002 이후), .hwpx, .hwt(한글 서식)</td></tr>
+<tr><th>주요 기능</th><td>원본 서식 그대로 보기, 읽기 모드(글자 크게), 확대/축소, 카카오톡·메일에서 바로 열기, 최근 문서, 공유</td></tr>
+<tr><th>개인정보</th><td>문서는 기기 안에서만 처리, 서버 전송 없음, 회원가입 없음</td></tr>
+<tr><th>할 수 없는 것</th><td>문서 편집, 암호 걸린 문서 열기</td></tr>
+</table>
+
+<h2>이런 분께 맞아요</h2>
+<ul>
+<li>학교 가정통신문, 관공서 공문, 회사 보고서가 <b>.hwp 파일</b>로 와서 아이폰에서 못 열고 있는 분</li>
+<li>카카오톡으로 받은 한글 파일을 <b>PC 없이</b> 바로 확인하고 싶은 분</li>
+<li>작은 A4 문서를 휴대폰에서 <b>크게 읽고</b> 싶은 분 (읽기 모드)</li>
+<li>문서를 외부 서버에 올리는 변환 서비스가 꺼려지는 분</li>
+</ul>
+
+<h2>사용 방법</h2>
+<ol>
+<li>App Store에서 <b>HWP 문서 뷰어</b>를 설치합니다.</li>
+<li>카카오톡·메일·파일 앱에서 한글 파일을 누르고 <b>공유</b>(또는 '다른 앱으로 열기') → <b>HWP 문서 뷰어</b>를 고릅니다. 앱 안의 <b>＋ 파일 열기</b>로 골라도 됩니다.</li>
+<li>문서가 원본 모양으로 열립니다. 글자가 작으면 <b>읽기 모드</b>를 누르세요.</li>
+</ol>
+<p>자세한 단계는 <a href="guides/index.html">이용 가이드</a>를 참고하세요.</p>
+
 <h2>자주 묻는 질문</h2>
-<p><b>열리지 않는 문서가 있어요.</b><br>한글 97 이전(HWP 3.0) 형식과 암호가 걸린 문서는 지원하지 않습니다.</p>
-<p><b>글자가 너무 작아요.</b><br>문서 화면 위의 '읽기 모드'를 누르면 화면에 맞게 크게 보여줍니다.</p>
-<h2>예시 문서 (Sample documents)</h2>
-<p>앱을 시험해 볼 수 있는 예시 문서입니다. / Sample files for testing the app:<br>
+<details open><summary>아이폰에서 hwp 파일을 무료로 여는 앱이 있나요?</summary><p>있습니다. &#x27;HWP 문서 뷰어 - hwp, hwpx 파일 열기&#x27;는 App Store에서 무료로 받을 수 있는 아이폰·아이패드용 한글 문서 뷰어입니다. 카카오톡이나 메일로 받은 .hwp, .hwpx 파일을 회원가입 없이 바로 열어볼 수 있습니다.</p></details><details open><summary>hwpx 파일도 열 수 있나요?</summary><p>네. .hwp(한글 2002 이후 형식), .hwpx, 한글 서식 파일(.hwt)을 모두 열 수 있습니다.</p></details><details open><summary>문서 서식이 깨지지 않나요?</summary><p>표, 글상자, 배경색, 글꼴 크기, 쪽 나눔을 원본 모양 그대로 그리는 엔진을 사용합니다. 한컴 서식 문서 2,720개와 실제 HWPX 문서 1,111개로 시험해 열리지 않는 문서 없이 확인했습니다. 아주 복잡한 일부 문서는 원본과 조금 다르게 보일 수 있습니다.</p></details><details open><summary>글자가 너무 작아서 읽기 힘들어요.</summary><p>문서 화면 위의 &#x27;읽기 모드&#x27;를 누르면 A4 문서를 휴대폰 화면 폭에 맞게 다시 배치하고 글자를 크게 보여줍니다. 다시 누르면 원본 모양으로 돌아갑니다.</p></details><details open><summary>문서가 서버로 전송되나요?</summary><p>아니요. 문서는 휴대폰 안에서만 처리되며 외부 서버로 전송되지 않습니다. 회원가입이나 로그인도 필요 없습니다.</p></details><details open><summary>문서를 편집할 수 있나요?</summary><p>아니요. HWP 문서 뷰어는 보기 전용 앱입니다. 편집이 필요하면 한글과컴퓨터의 공식 한컴오피스 앱 등을 이용해야 합니다.</p></details><details open><summary>정말 무료인가요?</summary><p>네, 무료입니다. 앱 아래쪽에 배너 광고가 있고, 문서를 몇 번 닫을 때마다 한 번 전면 광고가 나옵니다. 문서를 읽는 중에는 전면 광고가 나오지 않습니다. 인앱 결제는 없습니다.</p></details><details open><summary>안드로이드에서도 쓸 수 있나요?</summary><p>현재는 아이폰·아이패드(iOS 16.4 이상)용만 출시되어 있고, 안드로이드 버전은 준비 중입니다.</p></details><details open><summary>열리지 않는 문서도 있나요?</summary><p>암호가 걸린 문서는 열 수 없습니다. 그 밖에 열리지 않는 문서가 있으면 문의 페이지로 알려 주세요(문서 내용은 첨부하지 마세요).</p></details>
+
+<h2>예시 문서로 먼저 시험해 보기</h2>
+<p>앱 설치 후 아래 예시 파일을 Safari에서 열어 '공유 → HWP 문서 뷰어'로 열어보세요.<br>
 가정통신문: <a href="samples/notice.hwp">notice.hwp</a> · <a href="samples/notice.hwpx">notice.hwpx</a><br>
 업무보고서: <a href="samples/report.hwp">report.hwp</a> · <a href="samples/report.hwpx">report.hwpx</a></p>
-<p><a href="privacy.html">개인정보처리방침</a></p>
+
+<h2>지원·문의</h2>
+<p>사용 중 문제가 있거나 열리지 않는 문서가 있으면 <a href="https://github.com/huhjayeon/hwp-viewer-site/issues">문의 페이지</a>에 남겨 주세요. (문서 내용은 첨부하지 마세요)</p>
+
+<h2 lang="en">In English</h2>
+<p lang="en"><b>HWP Viewer</b> is a free iPhone and iPad app (iOS 16.4+) that opens Korean Hangul word-processor documents (.hwp, .hwpx, .hwt) with their original layout — tables, text boxes, colors and page breaks — plus a Reading Mode that reflows text to the phone width. No sign-up; documents are processed on the device and never uploaded. View only (no editing). <a href="https://apps.apple.com/kr/app/id6847586625">Download on the App Store</a>.</p>
+
+</main>
+<footer><div class="wrap">
+<p><a href="index.html">HWP 문서 뷰어</a> · <a href="guides/index.html">이용 가이드</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="https://github.com/huhjayeon/hwp-viewer-site/issues">문의</a></p>
+<p>HWP 문서 뷰어는 한글과컴퓨터와 무관한 독립 앱입니다. 한/글, HWP는 한글과컴퓨터의 상표입니다. 최종 업데이트 2026-12-19</p>
+</div></footer>
 </body></html>
